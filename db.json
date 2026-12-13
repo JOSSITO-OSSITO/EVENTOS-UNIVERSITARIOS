@@ -1,0 +1,37 @@
+{
+  "eventos": [
+    {
+      "id": "1",
+      "titulo": "Congreso de Inteligencia Artificial",
+      "tipo": "Conferencia",
+      "fecha": "2026-12-18",
+      "lugar": "Auditorio Central",
+      "cupo": 120
+    },
+    {
+      "titulo": "Prueba de Sistema",
+      "tipo": "Conferencia",
+      "fecha": "2026-12-14",
+      "lugar": "Auditorio",
+      "cupo": 50,
+      "id": "0hNeDYFP7H4"
+    }
+  ],
+  "participantes": [
+    {
+      "id": "1",
+      "nombre": "Lucia Quispe",
+      "correo": "lquispe@universidad.edu.pe",
+      "rol": "Estudiante",
+      "eventoId": 1
+    },
+    {
+      "nombre": "Jose Anahue Catunta",
+      "correo": "yosef.7p@gmail.com",
+      "rol": "Estudiante",
+      "eventoId": 1,
+      "id": "nBzFdEvGGHw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
